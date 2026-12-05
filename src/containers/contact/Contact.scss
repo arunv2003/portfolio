@@ -1,7 +1,7 @@
 @import "../../_globalColor";
 
 .contact-section {
-  padding: 28px 6%;
+  padding: 20px 6%;
   background: #0b0f17;
   border-top: 1px solid rgba(255, 255, 255, 0.05);
   position: relative;
@@ -25,7 +25,7 @@
   background: rgba(18, 24, 38, 0.8);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 18px;
-  padding: 36px;
+  padding: 24px 26px;
   display: flex;
   flex-direction: column;
   backdrop-filter: blur(10px);
@@ -56,32 +56,32 @@
 }
 
 .panel-title {
-  font-size: 1.6rem;
+  font-size: 1.45rem;
   font-weight: 700;
   color: #f8fafc;
-  margin: 0 0 12px 0;
+  margin: 0 0 8px 0;
   letter-spacing: -0.01em;
 }
 
 .panel-desc {
-  font-size: 1rem;
-  line-height: 1.65;
+  font-size: 0.94rem;
+  line-height: 1.55;
   color: #94a3b8;
-  margin: 0 0 32px 0;
+  margin: 0 0 20px 0;
 }
 
 .contact-channels {
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  margin-bottom: 32px;
+  gap: 10px;
+  margin-bottom: 20px;
 }
 
 .channel-item {
   display: flex;
   align-items: center;
-  gap: 16px;
-  padding: 12px 16px;
+  gap: 14px;
+  padding: 9px 14px;
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid rgba(255, 255, 255, 0.06);
   border-radius: 12px;
@@ -96,15 +96,15 @@
 }
 
 .channel-icon {
-  width: 42px;
-  height: 42px;
+  width: 36px;
+  height: 36px;
   border-radius: 10px;
   background: rgba(99, 102, 241, 0.15);
   color: #818cf8;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.1rem;
+  font-size: 1rem;
   flex-shrink: 0;
 }
 
@@ -164,16 +164,16 @@
   background: rgba(18, 24, 38, 0.8);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 18px;
-  padding: 34px 28px;
+  padding: 24px 26px;
   backdrop-filter: blur(10px);
   box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5);
 }
 
 .form-title {
-  font-size: 1.4rem;
+  font-size: 1.3rem;
   font-weight: 700;
   color: #f8fafc;
-  margin: 0 0 24px 0;
+  margin: 0 0 16px 0;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -199,7 +199,7 @@
 .contact-form {
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 14px;
   width: 100%;
   text-align: left;
 }
@@ -209,7 +209,7 @@
   flex-direction: column;
   align-items: stretch;
   width: 100%;
-  gap: 8px;
+  gap: 5px;
   text-align: left;
 }
 
@@ -233,18 +233,18 @@
   display: block;
   background: rgba(10, 15, 26, 0.92);
   border: 2px solid rgba(255, 255, 255, 0.18);
-  border-radius: 12px;
-  padding: 13px 18px;
+  border-radius: 10px;
+  padding: 9px 14px;
   color: #ffffff;
-  font-size: 1rem;
+  font-size: 0.94rem;
   font-weight: 500;
   font-family: inherit;
-  line-height: 1.5;
+  line-height: 1.45;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 input.form-input {
-  min-height: 50px;
+  min-height: 40px;
 }
 
 .form-input::placeholder {
@@ -261,11 +261,11 @@ input.form-input {
 }
 
 .form-textarea {
-  min-height: 130px;
+  min-height: 84px;
   height: auto;
   resize: vertical;
-  line-height: 1.6;
-  padding: 14px 18px;
+  line-height: 1.5;
+  padding: 10px 14px;
 }
 
 .submit-btn {
@@ -273,18 +273,18 @@ input.form-input {
   color: #ffffff;
   border: none;
   border-radius: 10px;
-  padding: 14px 24px;
-  font-size: 1rem;
+  padding: 10px 20px;
+  font-size: 0.96rem;
   font-weight: 600;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  min-height: 48px;
+  min-height: 42px;
   box-shadow: 0 6px 20px rgba(99, 102, 241, 0.35);
   transition: all 0.25s ease;
-  margin-top: 8px;
+  margin-top: 4px;
 }
 
 .submit-btn:hover {

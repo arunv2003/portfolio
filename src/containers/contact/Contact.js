@@ -42,7 +42,6 @@ export default function Contact() {
         <Fade bottom duration={800} distance="20px">
           <div className="section-header">
             <h2 className="section-title">{contactInfo.title}</h2>
-            <p className="section-subtitle">{contactInfo.subtitle}</p>
           </div>
         </Fade>
 
@@ -199,7 +198,7 @@ export default function Contact() {
                     name="message"
                     value={formData.message}
                     onChange={handleChange}
-                    rows="5"
+                    rows="3"
                     placeholder="Tell me about your project, timeline, or job requirement..."
                     required
                     className="form-input form-textarea"

@@ -105,27 +105,6 @@ function Header() {
           </a>
         </li>
         <li className="nav-actions">
-          <div className="nav-resume-group">
-            <a
-              href={greeting.resumeDriveBackup}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="nav-resume-btn"
-              onClick={closeMenu}
-              title="Open Resume in new tab"
-            >
-              <i className="fas fa-file-pdf"></i> View Resume
-            </a>
-            <a
-              href={greeting.resumeLink || "/Arun_Kumar_Verma_Resume.pdf"}
-              download="Arun_Kumar_Verma_Resume.pdf"
-              className="nav-download-btn"
-              onClick={closeMenu}
-              title="Download Resume PDF"
-            >
-              <i className="fas fa-download"></i> Download Resume
-            </a>
-          </div>
           <div className="nav-extras">
             <a
               href={socialMediaLinks.github}

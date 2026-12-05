@@ -13,15 +13,6 @@ export default function Footer() {
     <Fade bottom duration={800} distance="10px">
       <footer className={`modern-footer ${isDark ? "dark-footer" : "light-footer"}`}>
         <div className="footer-container">
-          <div className="footer-brand">
-            <a href="#greeting" className="footer-logo">
-              <span className="code-bracket">&lt;</span>
-              <span>{greeting.name}</span>
-              <span className="code-bracket">/&gt;</span>
-            </a>
-            <p className="footer-role">{greeting.role}</p>
-          </div>
-
           <div className="footer-social-links">
             <a
               href={socialMediaLinks.github}
@@ -54,7 +45,6 @@ export default function Footer() {
             <p className="copyright-text">
               &copy; {currentYear} {greeting.name}. All rights reserved.
             </p>
-            
           </div>
         </div>
       </footer>

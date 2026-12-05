@@ -123,14 +123,6 @@ export default function ProjectImageSlider({images = [], projectName = "Project"
           <span className="counter-separator">/</span>
           <span className="counter-total">{total}</span>
         </div>
-
-        {/* Auto Scroll Pulse Indicator */}
-        {!isPaused && (
-          <div className="live-scroll-status" title="Auto-scrolling live">
-            <span className="status-ping"></span>
-            <span className="status-label">Auto-scroll Active</span>
-          </div>
-        )}
       </div>
 
       {/* Navigation Arrows */}

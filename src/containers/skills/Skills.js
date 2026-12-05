@@ -16,8 +16,6 @@ export default function Skills() {
   // Engineering capability insights & live architecture code for each category
   const categoryDetails = {
     Backend: {
-      tag: "Core Specialization",
-      accent: "#10b981",
       badgeClass: "badge-backend",
       summary: "Designing high-concurrency Node.js and Express services with modular controller architectures, robust validation, and stateful/stateless auth.",
       capabilities: [
@@ -48,8 +46,6 @@ router.get("/api/admin/metrics", verifyJWT, checkRole(["admin"]), orderControlle
 module.exports = router;`
     },
     Database: {
-      tag: "Data Architecture",
-      accent: "#f59e0b",
       badgeClass: "badge-database",
       summary: "Architecting normalized relational schemas, type-safe ORM layers, NoSQL document stores, and in-memory caching for sub-millisecond retrieval.",
       capabilities: [
@@ -74,8 +70,6 @@ export const orders = mysqlTable("orders", {
 });`
     },
     Frontend: {
-      tag: "User Experience",
-      accent: "#38bdf8",
       badgeClass: "badge-frontend",
       summary: "Engineering responsive, performant user interfaces with React, Next.js, and utility-first styling systems that wow users on all screen sizes.",
       capabilities: [
@@ -109,8 +103,6 @@ export function useCartCheckout() {
 }`
     },
     "Tools & DevOps": {
-      tag: "Infrastructure",
-      accent: "#818cf8",
       badgeClass: "badge-devops",
       summary: "Managing production Linux VPS servers, setting up Nginx reverse proxies, orchestrating zero-downtime PM2 clusters, and managing Git CI/CD.",
       capabilities: [
@@ -141,8 +133,6 @@ server {
 }`
     },
     Integrations: {
-      tag: "Services & APIs",
-      accent: "#ec4899",
       badgeClass: "badge-integrations",
       summary: "Connecting enterprise third-party APIs for seamless e-commerce transactions, automated courier dispatch, and instant transactional messaging.",
       capabilities: [
@@ -216,11 +206,7 @@ module.exports = { verifyRazorpayWebhook };`
         {/* Section Header */}
         <Fade bottom duration={800} distance="20px">
           <div className="section-header">
-            <span className="section-eyebrow">Technical Competencies</span>
             <h2 className="section-title">Developer Stack &amp; Capabilities</h2>
-            <p className="section-subtitle">
-              Specialized in production-grade backend engineering, relational &amp; NoSQL data architecture, modern React interfaces, and cloud server orchestration.
-            </p>
           </div>
         </Fade>
 
@@ -275,9 +261,6 @@ module.exports = { verifyRazorpayWebhook };`
             {/* Column 1: Fluid Tech Pill Cloud */}
             <div className="tech-cloud-column">
               <div className="column-header">
-                <div className="category-meta-tag">
-                  <span className={`status-pill ${activeData.badgeClass}`}>{activeData.tag}</span>
-                </div>
                 <h3 className="category-heading">{activeCategory} Ecosystem</h3>
                 <p className="category-summary-desc">{activeData.summary}</p>
               </div>

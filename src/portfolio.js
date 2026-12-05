@@ -42,7 +42,6 @@ const socialMediaLinks = {
 // About Section
 const aboutSection = {
   title: "About Me",
-  subtitle: "Engineering Scalable Systems from Schema to Production",
   description:
     "I am a passionate Full Stack Developer with strong expertise in modern JavaScript and TypeScript ecosystems, backend architecture, relational & NoSQL databases, RESTful APIs, and secure role-based systems. I take pride in engineering end-to-end applications—translating complex business requirements into high-performance web frontends and rock-solid, production-ready server infrastructures.",
   stats: [
@@ -227,148 +226,171 @@ const architectureSection = {
 // Featured Full Stack Projects
 const bigProjects = {
   title: "Featured Projects",
-  subtitle: "PRODUCTION-READY FULL STACK APPLICATIONS & LIVE COMMERCIAL PLATFORMS",
   projects: [
     {
-      projectName: "Hotel Management System (Chacha Vatiza Hotels)",
-
-      // projectDesc:
-      //   "High-performance cloud operating system for hotels automating front desk reservations, guest billing, multi-property revenue management, and live housekeeping operations.",
+      projectName: "LIT Connect",
+      icon: "🎓",
+      category: "Management System",
+      isLive: true,
+      projectDesc:
+        "College ERP & institute management system for students, staff, attendance and exams.",
       images: [
         {
-          url: "/images/projects/chacha-vatiza/hotel_hero.png",
-
+          url: "/images/projects/lit-connect/lit_login.jpg",
+          caption: "LIT Connect Portal Login"
         },
         {
-          url: "/images/projects/chacha-vatiza/hotel_dashboard.png",
-
+          url: "/images/projects/lit-connect/lit_students.jpg",
+          caption: "Students Directory & Attendance Export"
         },
         {
-          url: "/images/projects/chacha-vatiza/hotel_features.png",
+          url: "/images/projects/lit-connect/lit_report_card.jpg",
+          caption: "Automated Student Report Card"
         },
         {
-          url: "/images/projects/chacha-vatiza/hotel_pricing.png",
-        },
-        {
-          url: "/images/projects/chacha-vatiza/hotel_reviews.png",
+          url: "/images/projects/lit-connect/lit_exam_results.jpg",
+          caption: "Mid Term & Class Test Performance"
         }
       ],
       techStack: [
-        "React",
+        "React.js",
+        "PHP",
+        "MySQL",
+        "Tailwind CSS",
+        "REST APIs"
+      ],
+      footerLink: [
+        {
+          name: "VISIT PROJECT",
+          url: "https://lit-connect.vercel.app",
+          icon: "fas fa-external-link-alt"
+        }
+      ]
+    },
+    {
+      projectName: "Chacha Vatiza Hotel Management",
+      icon: "🏨",
+      category: "SaaS",
+      isLive: true,
+      projectDesc:
+        "Multi-tenant hotel booking system with rooms, guest billing and live operations.",
+      images: [
+        {
+          url: "/images/projects/chacha-vatiza/hotel_hero.png"
+        },
+        {
+          url: "/images/projects/chacha-vatiza/hotel_dashboard.png"
+        },
+        {
+          url: "/images/projects/chacha-vatiza/hotel_features.png"
+        },
+        {
+          url: "/images/projects/chacha-vatiza/hotel_pricing.png"
+        },
+        {
+          url: "/images/projects/chacha-vatiza/hotel_reviews.png"
+        }
+      ],
+      techStack: [
         "Next.js",
         "Node.js",
-        "Express.js",
         "MongoDB",
         "Tailwind CSS",
         "Razorpay"
       ],
       footerLink: [
         {
-          name: "Source Code",
-          url: "https://github.com/arunv2003",
-          icon: "fab fa-github"
-        },
-        {
-          name: "Live Demo",
+          name: "VISIT PROJECT",
           url: "https://hotels-management-system-frontend.vercel.app",
           icon: "fas fa-external-link-alt"
         }
       ]
     },
     {
-      projectName: "Nutflix - Premium Dry Fruits Platform",
-
-      // projectDesc:
-      //  "Live commercial e-commerce platform for premium dry fruits and artisanal Tanzanian produce, featuring online store ordering, franchise partner onboarding, and logistics delivery.",
+      projectName: "Nutflix",
+      icon: "🥜",
+      category: "E-Commerce",
+      isLive: true,
+      projectDesc:
+        "Online dry fruits store with product catalog, franchise onboarding and checkout.",
       images: [
         {
-          url: "/images/projects/nutflix/nutclick_hero.png",
-
+          url: "/images/projects/nutflix/nutclick_hero.png"
         },
         {
-          url: "/images/projects/nutflix/nutclick_products.png",
+          url: "/images/projects/nutflix/nutclick_products.png"
         },
         {
-          url: "/images/projects/nutflix/nutclick_about.png",
+          url: "/images/projects/nutflix/nutclick_about.png"
         },
         {
-          url: "/images/projects/nutflix/nutclick_dashboard.png",
+          url: "/images/projects/nutflix/nutclick_dashboard.png"
         }
       ],
       techStack: [
         "React.js",
         "Node.js",
-        "Express.js",
         "MySQL",
         "Drizzle ORM",
-        "Tailwind CSS",
-        "REST APIs"
+        "Tailwind CSS"
       ],
       footerLink: [
         {
-          name: "Source Code",
-          url: "https://github.com/arunv2003",
-          icon: "fab fa-github"
-        },
-        {
-          name: "Live Demo",
+          name: "VISIT PROJECT",
           url: "https://www.nut-flix.in/",
           icon: "fas fa-external-link-alt"
         }
       ]
     },
     {
-      projectName: "Green Garden - Residential Society Management System",
-      //  projectDesc:
-      //    "Comprehensive cloud operating system for residential societies automating flat directories, resident records, security gate visitors, maintenance billing, and committee helpdesk.",
+      projectName: "Green Garden Society",
+      icon: "🌿",
+      category: "Management System",
+      isLive: true,
+      projectDesc:
+        "Society management system with members, billing, visitors and helpdesk.",
       images: [
         {
-          url: "/images/projects/green-garden/greengarden_dashboard.png",
+          url: "/images/projects/green-garden/greengarden_dashboard.png"
         },
         {
-          url: "/images/projects/green-garden/greengarden_residents.png",
+          url: "/images/projects/green-garden/greengarden_residents.png"
         },
         {
-          url: "/images/projects/green-garden/greengarden_master.png",
+          url: "/images/projects/green-garden/greengarden_master.png"
         }
       ],
       techStack: [
-        "React.js",
         "Next.js",
         "Node.js",
-        "Express.js",
         "MySQL",
         "Drizzle ORM",
-        "Tailwind CSS",
-        "REST APIs"
+        "Tailwind CSS"
       ],
       footerLink: [
         {
-          name: "Source Code",
-          url: "https://github.com/arunv2003",
-          icon: "fab fa-github"
-        },
-        {
-          name: "Live Demo",
+          name: "VISIT PROJECT",
           url: "https://green-garden.arunverma.online/",
           icon: "fas fa-external-link-alt"
         }
       ]
     },
     {
-      projectName: "Krishna Shop - E-Commerce Store",
-
-      //  projectDesc:
-      //   "Fast, interactive online shopping application built with React and Vite, featuring smooth product browsing, category filtering, cart management, and seamless mobile checkout.",
+      projectName: "Krishna Shop",
+      icon: "🛒",
+      category: "E-Commerce",
+      isLive: true,
+      projectDesc:
+        "Interactive e-commerce store with category filtering, cart and mobile checkout.",
       images: [
         {
-          url: "/images/projects/krishna-shop/forever_hero.png",
+          url: "/images/projects/krishna-shop/forever_hero.png"
         },
         {
-          url: "/images/projects/krishna-shop/forever_collection.png",
+          url: "/images/projects/krishna-shop/forever_collection.png"
         },
         {
-          url: "/images/projects/krishna-shop/forever_auth.png",
+          url: "/images/projects/krishna-shop/forever_auth.png"
         }
       ],
       techStack: [
@@ -376,18 +398,52 @@ const bigProjects = {
         "Vite",
         "JavaScript",
         "Tailwind CSS",
-        "REST APIs",
         "Vercel"
       ],
       footerLink: [
         {
-          name: "Source Code",
-          url: "https://github.com/arunv2003",
-          icon: "fab fa-github"
+          name: "VISIT PROJECT",
+          url: "https://krishna-shop-hs5z.vercel.app/",
+          icon: "fas fa-external-link-alt"
+        }
+      ]
+    },
+    {
+      projectName: "VinWorld Docket Management",
+      icon: "📦",
+      category: "Management System",
+      isLive: true,
+      projectDesc:
+        "Logistics docket management system with OCR photo scanning, shipment tracking, and Excel/CSV export.",
+      images: [
+        {
+          url: "/images/projects/vinworld-ocr/vinworld_dashboard.png",
+          caption: "Docket Dashboard & Analytics"
         },
         {
-          name: "Live Demo",
-          url: "https://krishna-shop-hs5z.vercel.app/",
+          url: "/images/projects/vinworld-ocr/vinworld_table.jpg",
+          caption: "Master Pickup & Delivery Data"
+        },
+        {
+          url: "/images/projects/vinworld-ocr/vinworld_create_docket.png",
+          caption: "Create Docket with OCR Photo Scan"
+        },
+        {
+          url: "/images/projects/vinworld-ocr/vinworld_login.png",
+          caption: "Employee Portal Login"
+        }
+      ],
+      techStack: [
+        "React.js",
+        "Node.js",
+        "OCR",
+        "Tailwind CSS",
+        "Vercel"
+      ],
+      footerLink: [
+        {
+          name: "VISIT PROJECT",
+          url: "https://vinworld-ocr.vercel.app/login",
           icon: "fas fa-external-link-alt"
         }
       ]
@@ -447,7 +503,7 @@ const educationInfo = {
       schoolName: "Dr. A. P. J. Abdul Kalam Technical University, Lucknow",
       collegeName: "R.R. Institute of Modern Technology, Lucknow",
       subHeader: "Bachelor of Technology (Information Technology)",
-      duration: "2021 – 2025",
+      duration: "july 2021 – july 2025",
       desc: "Focused on computer science fundamentals, data structures, algorithms, database management, and modern full-stack web architectures.",
       descBullets: [
         "Strong practical proficiency in MERN stack (MongoDB, Express.js, React.js, Node.js) and Next.js.",
@@ -515,8 +571,6 @@ const openSource = {
 // Contact Info
 const contactInfo = {
   title: "Let's Build Something Great",
-  subtitle:
-    "Have a project in mind, need a full-stack engineer, or want to discuss backend architectures? Feel free to reach out directly.",
   number: "+91 9648792390",
   email_address: "arunv2074@gmail.com",
   location: "Okhla Phase 1 Delhi, India",

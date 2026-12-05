@@ -16,11 +16,7 @@ export default function WorkExperience() {
       <div className="experience-container-main">
         <Fade bottom duration={800} distance="20px">
           <div className="section-header">
-            <span className="section-eyebrow">Track Record</span>
             <h2 className="section-title">Professional Experience</h2>
-            <p className="section-subtitle">
-              Engineering impact across commercial products, e-commerce, and business listings.
-            </p>
           </div>
         </Fade>
 

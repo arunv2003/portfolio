@@ -17,7 +17,6 @@ export default function About() {
         <Fade bottom duration={800} distance="20px">
           <div className="section-header">
             <h2 className="section-title">{aboutSection.title}</h2>
-            <p className="section-subtitle">{aboutSection.subtitle}</p>
           </div>
         </Fade>
 

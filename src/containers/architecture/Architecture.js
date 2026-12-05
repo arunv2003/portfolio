@@ -51,9 +51,7 @@ export default function Architecture() {
       <div className="architecture-container">
         <Fade bottom duration={800} distance="20px">
           <div className="section-header">
-            <span className="section-eyebrow">End-to-End Pipeline</span>
             <h2 className="section-title">{architectureSection.title}</h2>
-            <p className="section-subtitle">{architectureSection.subtitle}</p>
             {/* <div className="marquee-status-pill">
               <span className="pulse-dot"></span>
               <span>Continuous Pipeline • Hover to Pause</span>
