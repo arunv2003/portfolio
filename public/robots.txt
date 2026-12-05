@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://arunverma.online/sitemap.xml
+Sitemap: https://www.arunverma.online/sitemap.xml
