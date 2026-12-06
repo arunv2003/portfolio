@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Arun Kumar Verma AV Monogram">
+  <defs>
+    <linearGradient id="av-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#0b0f17" />
+    </linearGradient>
+    <linearGradient id="av-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#av-bg)" stroke="url(#av-accent)" stroke-width="2.5" />
+  <!-- Geometric A -->
+  <path d="M12.5 45 L21.5 19 L26.5 19 L35.5 45 L30.2 45 L28.2 38.8 L19.8 38.8 L17.8 45 Z M21.1 34.4 L26.9 34.4 L24 25.1 Z" fill="#f8fafc" />
+  <!-- Geometric V -->
+  <path d="M32.5 19 L38.1 19 L43.5 37.2 L48.9 19 L54.2 19 L46 45 L40.8 45 Z" fill="url(#av-accent)" />
+</svg>

@@ -53,22 +53,19 @@ const Main = () => {
   return (
     <div className={isDark ? "dark-mode" : "light-mode"}>
       <StyleProvider value={{isDark: isDark, changeTheme: changeTheme}}>
-        {isShowingSplashAnimation && splashScreen.enabled ? (
-          <SplashScreen />
-        ) : (
-          <>
-            <Header />
-            <Greeting />
-            <About />
-            <Skills />
-            <Architecture />
-            <StartupProject />
-            <WorkExperience />
-            <Contact />
-            <Footer />
-            <ScrollToTopButton />
-          </>
-        )}
+        {isShowingSplashAnimation && splashScreen.enabled && <SplashScreen />}
+        <Header />
+        <main>
+          <Greeting />
+          <About />
+          <Skills />
+          <Architecture />
+          <StartupProject />
+          <WorkExperience />
+          <Contact />
+        </main>
+        <Footer />
+        <ScrollToTopButton />
       </StyleProvider>
     </div>
   );

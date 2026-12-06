@@ -160,11 +160,21 @@ export default function Greeting() {
             <div className="hero-glow-orb" aria-hidden="true"></div>
 
             <div className="hero-tilted-frame">
-              <img
-                src="/arun.png"
-                alt={greeting.name}
-                className="hero-main-photo"
-              />
+              <picture>
+                <source
+                  srcSet="/arun-kumar-verma.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="/arun-kumar-verma.jpg"
+                  alt="Arun Kumar Verma - Full Stack Developer"
+                  width="800"
+                  height="854"
+                  decoding="async"
+                  fetchpriority="high"
+                  className="hero-main-photo"
+                />
+              </picture>
             </div>
 
             {/* Top-Right Pill */}

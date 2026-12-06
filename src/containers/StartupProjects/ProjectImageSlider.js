@@ -111,6 +111,7 @@ export default function ProjectImageSlider({images = [], projectName = "Project"
                 src={resolveUrl(item.url)}
                 alt={item.caption || `${projectName} screenshot ${idx + 1}`}
                 loading="lazy"
+                decoding="async"
                 className="slider-img"
               />
             </div>

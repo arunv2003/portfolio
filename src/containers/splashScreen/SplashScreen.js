@@ -15,17 +15,26 @@ export default function SplashScreen() {
           <div className="splash-orbit-ring"></div>
           <div className="splash-spinner-border"></div>
           <div className="splash-avatar-frame">
-            <img
-              src="/arun.png"
-              alt={greeting.name}
-              className="splash-avatar-img"
-            />
+            <picture>
+              <source
+                srcSet="/arun-kumar-verma.webp"
+                type="image/webp"
+              />
+              <img
+                src="/arun-kumar-verma.jpg"
+                alt="Arun Kumar Verma - Full Stack Developer"
+                width="138"
+                height="138"
+                decoding="async"
+                className="splash-avatar-img"
+              />
+            </picture>
           </div>
         </div>
 
         {/* Name & Styled Role */}
         <div className="splash-text-group">
-          <h1 className="splash-name">{greeting.name}</h1>
+          <p className="splash-name">{greeting.name}</p>
           <div className="splash-role-wrapper">
             <span className="splash-role-line left" aria-hidden="true"></span>
             <span className="splash-role">{greeting.role}</span>

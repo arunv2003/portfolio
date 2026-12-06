@@ -1,6 +1,6 @@
 {
-  "short_name": "DeveloperFolio",
-  "name": "DeveloperFolio",
+  "short_name": "Arun Verma",
+  "name": "Arun Kumar Verma | Full Stack Developer",
   "icons": [
     {
       "src": "/favicon.ico",
@@ -8,18 +8,18 @@
       "type": "image/x-icon"
     },
     {
-      "src": "/android-chrome-192x192.png?v=arun1",
+      "src": "/android-chrome-192x192.png",
       "type": "image/png",
       "sizes": "192x192"
     },
     {
-      "src": "/android-chrome-384x384.png?v=arun1",
+      "src": "/android-chrome-384x384.png",
       "type": "image/png",
       "sizes": "384x384"
     }
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#6c63ff",
-  "background_color": "#ffffff"
+  "theme_color": "#0d1117",
+  "background_color": "#0b0f17"
 }
