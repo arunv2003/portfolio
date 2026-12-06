@@ -1,7 +1,7 @@
 import React, {useContext} from "react";
 import {Fade} from "react-reveal";
 import "./About.scss";
-import {aboutSection} from "../../portfolio";
+import {aboutSection, greeting, socialMediaLinks} from "../../portfolio";
 import StyleContext from "../../contexts/StyleContext";
 
 export default function About() {
@@ -23,9 +23,29 @@ export default function About() {
         <div className="about-grid">
           <Fade left duration={800} distance="30px">
             <div className="about-narrative-card">
-              {/* <div className="card-badge">
-                <i className="fas fa-terminal"></i> Engineer Mindset
-              </div> */}
+              <div className="about-identity-header">
+                <picture className="about-avatar-picture">
+                  <source srcSet="/arun-kumar-verma.webp" type="image/webp" />
+                  <img
+                    src="/arun-kumar-verma.jpg"
+                    alt="Arun Kumar Verma - Full Stack Developer (MERN Stack)"
+                    width="72"
+                    height="77"
+                    loading="lazy"
+                    className="about-avatar-img"
+                  />
+                </picture>
+                <div className="about-identity-meta">
+                  <h3 className="about-identity-name">{greeting.name}</h3>
+                  <p className="about-identity-role">{greeting.role} (MERN Stack)</p>
+                  <div className="about-quick-links">
+                    <a href="#skills">Skills</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
+                  </div>
+                </div>
+              </div>
+
               <p className="narrative-text">
                 {aboutSection.description}
               </p>
@@ -42,6 +62,24 @@ export default function About() {
                   <span className="highlight-icon"><i className="fas fa-check-circle"></i></span>
                   <span><strong>Reliability &amp; Scale:</strong> Scalable relational schemas, NoSQL caching, and zero-downtime PM2/Nginx deployments.</span>
                 </div>
+              </div>
+
+              <div className="about-social-profiles" aria-label="Official Social Profiles">
+                <a href={socialMediaLinks.linkedin} target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
+                  <i className="fab fa-linkedin-in"></i>
+                </a>
+                <a href={socialMediaLinks.github} target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
+                  <i className="fab fa-github"></i>
+                </a>
+                <a href={socialMediaLinks.facebook} target="_blank" rel="noopener noreferrer" title="Facebook" aria-label="Facebook">
+                  <i className="fab fa-facebook-f"></i>
+                </a>
+                <a href={socialMediaLinks.instagram} target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram">
+                  <i className="fab fa-instagram"></i>
+                </a>
+                <a href={socialMediaLinks.youtube} target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="YouTube">
+                  <i className="fab fa-youtube"></i>
+                </a>
               </div>
             </div>
           </Fade>

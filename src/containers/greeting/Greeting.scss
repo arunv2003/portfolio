@@ -373,10 +373,60 @@
 }
 
 .hero-social-link:hover {
-  color: #38bdf8;
-  background: rgba(56, 189, 248, 0.1);
-  border-color: rgba(56, 189, 248, 0.3);
   transform: translateY(-2px);
+}
+
+.hero-social-link[title="LinkedIn"] {
+  color: #0a66c2;
+  &:hover {
+    background: rgba(10, 102, 194, 0.12);
+    border-color: rgba(10, 102, 194, 0.4);
+  }
+}
+
+.hero-social-link[title="GitHub"] {
+  color: #f0f6fc;
+  &:hover {
+    background: rgba(240, 246, 252, 0.12);
+    border-color: rgba(240, 246, 252, 0.4);
+  }
+}
+
+.hero-social-link[title="Facebook"] {
+  color: #1877f2;
+  &:hover {
+    background: rgba(24, 119, 242, 0.12);
+    border-color: rgba(24, 119, 242, 0.4);
+  }
+}
+
+.hero-social-link[title="Instagram"] {
+  i {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  &:hover {
+    background: rgba(228, 64, 95, 0.12);
+    border-color: rgba(228, 64, 95, 0.4);
+  }
+}
+
+.hero-social-link[title="YouTube"] {
+  color: #ff0000;
+  &:hover {
+    background: rgba(255, 0, 0, 0.12);
+    border-color: rgba(255, 0, 0, 0.4);
+  }
+}
+
+.hero-social-link[title="Email"] {
+  color: #ea4335;
+  &:hover {
+    background: rgba(234, 67, 53, 0.12);
+    border-color: rgba(234, 67, 53, 0.4);
+  }
 }
 
 .hero-visual-wrapper {
@@ -933,15 +983,16 @@
   }
 
   .hero-social-link {
-    color: #334155;
     background: #ffffff;
     border-color: rgba(0, 0, 0, 0.1);
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
 
-    &:hover {
-      color: #4f46e5;
-      background: #eef2ff;
-      border-color: #a5b4fc;
+    &[title="GitHub"] {
+      color: #181717;
+      &:hover {
+        background: rgba(24, 23, 23, 0.08);
+        border-color: rgba(24, 23, 23, 0.35);
+      }
     }
   }
   .floating-badge {

@@ -71,6 +71,141 @@
   box-shadow: 0 25px 50px -15px rgba(0, 0, 0, 0.6);
 }
 
+.about-identity-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.about-avatar-picture {
+  flex-shrink: 0;
+}
+
+.about-avatar-img {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(99, 102, 241, 0.5);
+  display: block;
+}
+
+.about-identity-meta {
+  min-width: 0;
+}
+
+.about-identity-name {
+  margin: 0 0 2px 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.about-identity-role {
+  margin: 0 0 8px 0;
+  font-size: 0.88rem;
+  color: #818cf8;
+  font-weight: 500;
+}
+
+.about-quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  a {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #94a3b8;
+    text-decoration: none;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.2s ease;
+
+    &:hover {
+      color: #f8fafc;
+      border-color: rgba(99, 102, 241, 0.5);
+    }
+  }
+}
+
+.about-social-profiles {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+  a {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #cbd5e1;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    text-decoration: none;
+    transition: all 0.2s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+
+    &[title="LinkedIn"] {
+      color: #0a66c2;
+      &:hover {
+        background: rgba(10, 102, 194, 0.15);
+        border-color: rgba(10, 102, 194, 0.5);
+      }
+    }
+
+    &[title="GitHub"] {
+      color: #f0f6fc;
+      &:hover {
+        background: rgba(240, 246, 252, 0.15);
+        border-color: rgba(240, 246, 252, 0.5);
+      }
+    }
+
+    &[title="Facebook"] {
+      color: #1877f2;
+      &:hover {
+        background: rgba(24, 119, 242, 0.15);
+        border-color: rgba(24, 119, 242, 0.5);
+      }
+    }
+
+    &[title="Instagram"] {
+      i {
+        background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      &:hover {
+        background: rgba(228, 64, 95, 0.15);
+        border-color: rgba(228, 64, 95, 0.5);
+      }
+    }
+
+    &[title="YouTube"] {
+      color: #ff0000;
+      &:hover {
+        background: rgba(255, 0, 0, 0.15);
+        border-color: rgba(255, 0, 0, 0.5);
+      }
+    }
+  }
+}
+
 .card-badge {
   display: inline-flex;
   align-items: center;
@@ -222,6 +357,46 @@
 
   .narrative-text {
     color: #334155;
+  }
+
+  .about-identity-header {
+    border-bottom-color: rgba(0, 0, 0, 0.08);
+  }
+
+  .about-identity-name {
+    color: #0f172a;
+  }
+
+  .about-identity-role {
+    color: #4f46e5;
+  }
+
+  .about-quick-links a {
+    color: #475569;
+    background: #f1f5f9;
+    border-color: rgba(0, 0, 0, 0.08);
+
+    &:hover {
+      color: #0f172a;
+      border-color: rgba(79, 70, 229, 0.4);
+    }
+  }
+
+  .about-social-profiles {
+    border-top-color: rgba(0, 0, 0, 0.08);
+
+    a {
+      background: #f1f5f9;
+      border-color: rgba(0, 0, 0, 0.08);
+
+      &[title="GitHub"] {
+        color: #181717;
+        &:hover {
+          background: rgba(24, 23, 23, 0.08);
+          border-color: rgba(24, 23, 23, 0.35);
+        }
+      }
+    }
   }
 
   .highlight-item {

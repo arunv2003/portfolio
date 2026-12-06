@@ -68,11 +68,60 @@
 }
 
 .footer-social-btn:hover {
-  background: rgba(99, 102, 241, 0.2);
-  border-color: rgba(99, 102, 241, 0.4);
-  color: #ffffff;
   transform: translateY(-3px);
-  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+}
+
+.footer-social-btn[title="LinkedIn"] {
+  color: #0a66c2;
+  &:hover {
+    background: rgba(10, 102, 194, 0.15);
+    border-color: rgba(10, 102, 194, 0.45);
+  }
+}
+
+.footer-social-btn[title="GitHub"] {
+  color: #f0f6fc;
+  &:hover {
+    background: rgba(240, 246, 252, 0.12);
+    border-color: rgba(240, 246, 252, 0.4);
+  }
+}
+
+.footer-social-btn[title="Facebook"] {
+  color: #1877f2;
+  &:hover {
+    background: rgba(24, 119, 242, 0.15);
+    border-color: rgba(24, 119, 242, 0.45);
+  }
+}
+
+.footer-social-btn[title="Instagram"] {
+  i {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  &:hover {
+    background: rgba(228, 64, 95, 0.15);
+    border-color: rgba(228, 64, 95, 0.45);
+  }
+}
+
+.footer-social-btn[title="YouTube"] {
+  color: #ff0000;
+  &:hover {
+    background: rgba(255, 0, 0, 0.15);
+    border-color: rgba(255, 0, 0, 0.45);
+  }
+}
+
+.footer-social-btn[title="Email"] {
+  color: #ea4335;
+  &:hover {
+    background: rgba(234, 67, 53, 0.15);
+    border-color: rgba(234, 67, 53, 0.45);
+  }
 }
 
 .footer-bottom-text {
@@ -108,13 +157,14 @@
 
   .footer-social-btn {
     background: #f1f5f9;
-    color: #334155;
     border-color: rgba(0, 0, 0, 0.08);
 
-    &:hover {
-      background: #eef2ff;
-      color: #4f46e5;
-      border-color: #c7d2fe;
+    &[title="GitHub"] {
+      color: #181717;
+      &:hover {
+        background: rgba(24, 23, 23, 0.08);
+        border-color: rgba(24, 23, 23, 0.35);
+      }
     }
   }
 

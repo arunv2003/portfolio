@@ -33,6 +33,9 @@ const greeting = {
 const socialMediaLinks = {
   github: "https://github.com/arunv2003",
   linkedin: "https://www.linkedin.com/in/arun-kumar-verma-796435286/",
+  facebook: "https://www.facebook.com/people/Arun-Verma/61578231356469/",
+  instagram: "https://www.instagram.com/_suryavanshi_1007/",
+  youtube: "https://www.youtube.com/@arunverma_2003",
   gmail: "arunv2074@gmail.com",
   phone: "+919648792390",
   location: "Okhla Phase 1 Delhi, India",

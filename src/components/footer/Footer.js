@@ -20,6 +20,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="footer-social-btn"
               title="GitHub"
+              aria-label="GitHub"
             >
               <i className="fab fa-github"></i>
             </a>
@@ -29,13 +30,45 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="footer-social-btn"
               title="LinkedIn"
+              aria-label="LinkedIn"
             >
               <i className="fab fa-linkedin-in"></i>
+            </a>
+            <a
+              href={socialMediaLinks.facebook}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-social-btn"
+              title="Facebook"
+              aria-label="Facebook"
+            >
+              <i className="fab fa-facebook-f"></i>
+            </a>
+            <a
+              href={socialMediaLinks.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-social-btn"
+              title="Instagram"
+              aria-label="Instagram"
+            >
+              <i className="fab fa-instagram"></i>
+            </a>
+            <a
+              href={socialMediaLinks.youtube}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-social-btn"
+              title="YouTube"
+              aria-label="YouTube"
+            >
+              <i className="fab fa-youtube"></i>
             </a>
             <a
               href={`mailto:${socialMediaLinks.gmail}`}
               className="footer-social-btn"
               title="Email"
+              aria-label="Email"
             >
               <i className="fas fa-envelope"></i>
             </a>

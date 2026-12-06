@@ -102,13 +102,45 @@ export default function Greeting() {
                   rel="noopener noreferrer"
                   className="hero-social-link"
                   title="GitHub"
+                  aria-label="Arun Kumar Verma on GitHub"
                 >
                   <i className="fab fa-github"></i>
+                </a>
+                <a
+                  href={socialMediaLinks.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hero-social-link"
+                  title="Facebook"
+                  aria-label="Arun Kumar Verma on Facebook"
+                >
+                  <i className="fab fa-facebook-f"></i>
+                </a>
+                <a
+                  href={socialMediaLinks.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hero-social-link"
+                  title="Instagram"
+                  aria-label="Arun Kumar Verma on Instagram"
+                >
+                  <i className="fab fa-instagram"></i>
+                </a>
+                <a
+                  href={socialMediaLinks.youtube}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hero-social-link"
+                  title="YouTube"
+                  aria-label="Arun Kumar Verma on YouTube"
+                >
+                  <i className="fab fa-youtube"></i>
                 </a>
                 <a
                   href={`mailto:${socialMediaLinks.gmail}`}
                   className="hero-social-link"
                   title="Email"
+                  aria-label="Email Arun Kumar Verma"
                 >
                   <i className="fas fa-envelope"></i>
                 </a>
