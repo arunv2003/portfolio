@@ -79,6 +79,7 @@ export default function Greeting() {
                 <a
                   href={greeting.resumeLink || "/Arun_Kumar_Verma_Resume.pdf"}
                   download="Arun_Kumar_Verma_Resume.pdf"
+                  rel="nofollow"
                   className="btn btn-hero-outline"
                 >
                   <i className="fas fa-download"></i> Download Resume
