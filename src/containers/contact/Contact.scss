@@ -28,6 +28,8 @@
   padding: 24px 26px;
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  box-sizing: border-box;
   backdrop-filter: blur(10px);
   box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5);
 }
@@ -111,6 +113,8 @@
 .channel-text {
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  flex: 1;
 }
 
 .channel-label {
@@ -122,16 +126,18 @@
 }
 
 .channel-value {
-  font-size: 0.96rem;
+  font-size: clamp(0.84rem, 1.4vw, 0.96rem);
   color: #f1f5f9;
   font-weight: 500;
+  overflow-wrap: anywhere;
   word-break: break-word;
 }
 
 
 .contact-social-row {
   display: flex;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 10px;
   margin-top: auto;
 }
 
@@ -165,6 +171,8 @@
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 18px;
   padding: 24px 26px;
+  min-width: 0;
+  box-sizing: border-box;
   backdrop-filter: blur(10px);
   box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5);
 }
@@ -380,7 +388,7 @@ input.form-input {
   }
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1024px) {
   .contact-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 24px;

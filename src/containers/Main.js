@@ -9,6 +9,7 @@ import WorkExperience from "./workExperience/WorkExperience";
 import Contact from "./contact/Contact";
 import Footer from "../components/footer/Footer";
 import ScrollToTopButton from "./topbutton/Top";
+import VoiceAssistant from "../components/voiceAssistant/VoiceAssistant";
 import SplashScreen from "./splashScreen/SplashScreen";
 import {splashScreen} from "../portfolio";
 import {StyleProvider} from "../contexts/StyleContext";
@@ -66,6 +67,7 @@ const Main = () => {
         </main>
         <Footer />
         <ScrollToTopButton />
+        <VoiceAssistant />
       </StyleProvider>
     </div>
   );

@@ -1,5 +1,6 @@
 {
   "homepage": "https://www.arunverma.online/",
+  "proxy": "http://localhost:3001",
   "name": "developerfolio",
   "version": "0.1.0",
   "private": true,
@@ -23,6 +24,7 @@
   "scripts": {
     "predeploy": "npm run build",
     "start": "node fetch.js && react-scripts start",
+    "dev:api": "node dev-api.js",
     "build": "node fetch.js && react-scripts build",
     "deploy": "gh-pages -b master -d build",
     "test": "react-scripts test",
