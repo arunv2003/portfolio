@@ -231,6 +231,51 @@ const bigProjects = {
   title: "Featured Projects",
   projects: [
     {
+      projectName: "Satya Collection",
+      icon: "💼",
+      category: "Management System",
+      isLive: true,
+      projectDesc:
+        "Digital workforce & field-collection portal with employee self-onboarding, attendance matrix, customer loan directory, and real-time task tracking.",
+      images: [
+        {
+          url: "/images/projects/satya-collection/satya_portal.jpg",
+          caption: "Satya Collection Self-Onboarding & Login Portal"
+        },
+        {
+          url: "/images/projects/satya-collection/satya_login.jpg",
+          caption: "Workforce Management Authentication"
+        },
+        {
+          url: "/images/projects/satya-collection/satya_attendance.png",
+          caption: "Monthly Attendance Matrix"
+        },
+        {
+          url: "/images/projects/satya-collection/satya_customers.jpg",
+          caption: "Customers Directory & Loan Profiles"
+        },
+        {
+          url: "/images/projects/satya-collection/satya_tasks.jpg",
+          caption: "Team Tasks & Collection Tracking"
+        }
+      ],
+      techStack: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Tailwind CSS",
+        "Google Maps API"
+      ],
+      footerLink: [
+        {
+          name: "VISIT PROJECT",
+          url: "https://styacolletion-frontend.vercel.app/",
+          icon: "fas fa-external-link-alt"
+        }
+      ]
+    },
+    {
       projectName: "LIT Connect",
       icon: "🎓",
       category: "Management System",
