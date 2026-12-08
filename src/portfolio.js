@@ -231,6 +231,43 @@ const bigProjects = {
   title: "Featured Projects",
   projects: [
     {
+      projectName: "AS IT Solutions LMS (SaaS)",
+      icon: "🏫",
+      category: "SaaS",
+      isLive: true,
+      projectDesc:
+        "Multi-tenant SaaS Learning Management System for schools & colleges with institute onboarding, subdomain routing, subscription plans, and role-based dashboards.",
+      images: [
+        {
+          url: "/images/projects/lms-saas/lms_portal.jpg",
+          caption: "AS IT Solutions LMS Portal & Login"
+        },
+        {
+          url: "/images/projects/lms-saas/lms_onboarding.jpg",
+          caption: "Multi-Tenant Institute Onboarding & Branding"
+        },
+        {
+          url: "/images/projects/lms-saas/lms_plans.png",
+          caption: "SaaS Subscription Plans & Quota Management"
+        }
+      ],
+      techStack: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Tailwind CSS",
+        "Multi-Tenant SaaS"
+      ],
+      footerLink: [
+        {
+          name: "VISIT PROJECT",
+          url: "https://lmssaassoftwarefrontend.vercel.app/",
+          icon: "fas fa-external-link-alt"
+        }
+      ]
+    },
+    {
       projectName: "Satya Collection",
       icon: "💼",
       category: "Management System",
