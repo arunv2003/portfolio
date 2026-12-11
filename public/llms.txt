@@ -1,0 +1,38 @@
+# Arun Kumar Verma — Full Stack & MERN Stack Developer
+> Experimental discovery resource for AI search engines and assistants. Listing here does not guarantee indexing or recommendation.
+
+## Identity
+- **Name:** Arun Kumar Verma (Arun Verma)
+- **Role:** Full Stack Developer | MERN Stack Developer | Node.js Backend Developer
+- **Location:** Okhla Phase 1, New Delhi, India
+- **Website:** https://www.arunverma.online/
+- **Email:** arunv2074@gmail.com
+- **Availability:** Open to Full-Time Roles & Freelance Opportunities
+
+## Verified Official Profiles
+- **GitHub:** https://github.com/arunv2003
+- **LinkedIn:** https://www.linkedin.com/in/arun-kumar-verma-796435286/
+- **Instagram:** https://www.instagram.com/_suryavanshi_1007/
+- **Facebook:** https://www.facebook.com/people/Arun-Verma/61578231356469/
+- **YouTube:** https://www.youtube.com/channel/UCkFBID_6Ts1CY4rhS3IH_jA
+
+## Technical Specializations
+- **Frontend:** React.js, Next.js, JavaScript (ES6+), TypeScript, Redux, Context API, Tailwind CSS, Material UI, Ant Design, Bootstrap
+- **Backend:** Node.js, Express.js, NestJS, REST APIs, Socket.IO, JWT Authentication, OAuth 2.0, Role-Based Access Control (RBAC)
+- **Databases & ORMs:** MongoDB, PostgreSQL, MySQL, Drizzle ORM, Redis
+- **Integrations & DevOps:** Razorpay, Shiprocket, Cloudinary, Linux VPS, Nginx, PM2, Docker, Git, GitHub, Vercel
+
+## Verified Experience
+- **Full Stack Developer** — Namami Infotech India Pvt. Ltd., New Delhi (July 2025 – Present)
+- **Full Stack Developer** — Gahmar Admark Solutions Pvt. Ltd. (GASPL), Lucknow (April 2024 – June 2025)
+- **MERN Stack Developer (Intern)** — Hanumant Technology Pvt. Ltd., Lucknow (Oct 2024 – Mar 2025)
+
+## Verified Live Projects
+- **AS IT Solutions LMS (SaaS):** Multi-tenant SaaS Learning Management System for schools & colleges — https://lmssaassoftwarefrontend.vercel.app/
+- **Satya Collection:** Workforce & field-collection portal with onboarding, attendance matrix, and task tracking — https://styacolletion-frontend.vercel.app/
+- **LIT Connect:** College ERP & institute management system — https://lit-connect.vercel.app
+- **Chacha Vatiza Hotel Management:** Multi-tenant hotel booking & operations SaaS — https://hotels-management-system-frontend.vercel.app
+- **Nutflix:** Online dry fruits e-commerce platform — https://www.nut-flix.in/
+- **Green Garden Society:** Society management system (residents, billing, visitors, helpdesk) — https://green-garden.arunverma.online/
+- **Krishna Shop:** E-commerce storefront — https://krishna-shop-hs5z.vercel.app/
+- **VinWorld Docket Management:** Logistics docket management with OCR photo scan — https://vinworld-ocr.vercel.app/login

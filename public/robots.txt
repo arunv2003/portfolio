@@ -1,5 +1,24 @@
 # https://www.robotstxt.org/robotstxt.html
+# Search & AI Search Crawlers
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+# AI Model Training Crawler (configured separately from OAI-SearchBot)
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+
 User-agent: *
 Allow: /
+Disallow: /api/
 
 Sitemap: https://www.arunverma.online/sitemap.xml

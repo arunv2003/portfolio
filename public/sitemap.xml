@@ -3,13 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.arunverma.online/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://www.arunverma.online/arun-kumar-verma.webp</image:loc>
-      <image:title>Arun Kumar Verma - Full Stack Developer</image:title>
-      <image:caption>Profile photo of Arun Kumar Verma, Full Stack Developer</image:caption>
+      <image:title>Arun Kumar Verma - Full Stack &amp; MERN Stack Developer</image:title>
+      <image:caption>Profile photo of Arun Kumar Verma, Full Stack Developer in India</image:caption>
     </image:image>
   </url>
 </urlset>
