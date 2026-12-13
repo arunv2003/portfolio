@@ -28,6 +28,7 @@
 - **MERN Stack Developer (Intern)** — Hanumant Technology Pvt. Ltd., Lucknow (Oct 2024 – Mar 2025)
 
 ## Verified Live Projects
+- **Arun Enterprises HRMS:** Enterprise HRMS with executive dashboard, employee directory, attendance & leave calendar, payroll & payslips, dynamic RBAC, and analytics — https://arunenterprises.arunverma.online/
 - **AS IT Solutions LMS (SaaS):** Multi-tenant SaaS Learning Management System for schools & colleges — https://lmssaassoftwarefrontend.vercel.app/
 - **Satya Collection:** Workforce & field-collection portal with onboarding, attendance matrix, and task tracking — https://styacolletion-frontend.vercel.app/
 - **LIT Connect:** College ERP & institute management system — https://lit-connect.vercel.app
@@ -35,4 +36,7 @@
 - **Nutflix:** Online dry fruits e-commerce platform — https://www.nut-flix.in/
 - **Green Garden Society:** Society management system (residents, billing, visitors, helpdesk) — https://green-garden.arunverma.online/
 - **Krishna Shop:** E-commerce storefront — https://krishna-shop-hs5z.vercel.app/
+- **Chauhan Medical Store:** Business web platform for Chauhan Pharma & Chauhan Tenthouse — https://chauhan-medical-store.vercel.app/
+- **Vedanta Tech:** Distributed network infrastructure & technology web platform — https://vedanta-tech.arunverma.online/
+- **Nikhil Offset:** Employee management system — https://nikhiloffset.vercel.app/
 - **VinWorld Docket Management:** Logistics docket management with OCR photo scan — https://vinworld-ocr.vercel.app/login

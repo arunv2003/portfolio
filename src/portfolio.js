@@ -231,6 +231,57 @@ const bigProjects = {
   title: "Featured Projects",
   projects: [
     {
+      projectName: "Arun Enterprises HRMS",
+      icon: "👥",
+      category: "Management System",
+      isLive: true,
+      projectDesc:
+        "Enterprise Human Resource Management System (HRMS) with executive dashboard, employee directory, attendance & leave calendar, automated payroll & payslips, dynamic RBAC permissions, and workforce analytics.",
+      images: [
+        {
+          url: "/images/projects/arun-enterprises-hrms/hrms_dashboard.jpg",
+          caption: "Executive Workforce & Payroll Dashboard"
+        },
+        {
+          url: "/images/projects/arun-enterprises-hrms/hrms_employees.png",
+          caption: "Employee Management Directory"
+        },
+        {
+          url: "/images/projects/arun-enterprises-hrms/hrms_attendance.jpg",
+          caption: "Attendance Calendar & Check-In/Out Tracking"
+        },
+        {
+          url: "/images/projects/arun-enterprises-hrms/hrms_payslip.jpg",
+          caption: "Automated Payslip & Statutory Payroll"
+        },
+        {
+          url: "/images/projects/arun-enterprises-hrms/hrms_rbac.jpg",
+          caption: "Roles & Dynamic 225-Permission RBAC Matrix"
+        },
+        {
+          url: "/images/projects/arun-enterprises-hrms/hrms_analytics.jpg",
+          caption: "Workforce Reports & Analytics"
+        },
+        {
+          url: "/images/projects/arun-enterprises-hrms/hrms_login.jpg",
+          caption: "HRMS Portal Sign In"
+        }
+      ],
+      techStack: [
+        "Next.js",
+        "Material UI",
+        "Tailwind CSS",
+        "RBAC"
+      ],
+      footerLink: [
+        {
+          name: "VISIT PROJECT",
+          url: "https://arunenterprises.arunverma.online/",
+          icon: "fas fa-external-link-alt"
+        }
+      ]
+    },
+    {
       projectName: "AS IT Solutions LMS (SaaS)",
       icon: "🏫",
       category: "SaaS",
@@ -456,39 +507,6 @@ const bigProjects = {
         {
           name: "VISIT PROJECT",
           url: "https://green-garden.arunverma.online/",
-          icon: "fas fa-external-link-alt"
-        }
-      ]
-    },
-    {
-      projectName: "Krishna Shop",
-      icon: "🛒",
-      category: "E-Commerce",
-      isLive: true,
-      projectDesc:
-        "Interactive e-commerce store with category filtering, cart and mobile checkout.",
-      images: [
-        {
-          url: "/images/projects/krishna-shop/forever_hero.png"
-        },
-        {
-          url: "/images/projects/krishna-shop/forever_collection.png"
-        },
-        {
-          url: "/images/projects/krishna-shop/forever_auth.png"
-        }
-      ],
-      techStack: [
-        "React.js",
-        "Vite",
-        "JavaScript",
-        "Tailwind CSS",
-        "Vercel"
-      ],
-      footerLink: [
-        {
-          name: "VISIT PROJECT",
-          url: "https://krishna-shop-hs5z.vercel.app/",
           icon: "fas fa-external-link-alt"
         }
       ]
@@ -731,6 +749,41 @@ const resumeSection = {
 
 const isHireable = true;
 
+const otherProjects = {
+  title: "Other Projects",
+  display: true,
+  projects: [
+    {
+      projectName: "Krishna Shop",
+      icon: "🛒",
+      projectDesc:
+        "Interactive e-commerce store with category filtering, cart, and mobile checkout.",
+      url: "https://krishna-shop-hs5z.vercel.app/"
+    },
+    {
+      projectName: "Chauhan Medical Store",
+      icon: "💊",
+      projectDesc:
+        "Business web platform for Chauhan Pharma & Chauhan Tenthouse.",
+      url: "https://chauhan-medical-store.vercel.app/"
+    },
+    {
+      projectName: "Vedanta Tech",
+      icon: "🌐",
+      projectDesc:
+        "Distributed network infrastructure and technology services web platform.",
+      url: "https://vedanta-tech.arunverma.online/"
+    },
+    {
+      projectName: "Nikhil Offset",
+      icon: "🏢",
+      projectDesc:
+        "Employee management system for staff records, operations, and daily tracking.",
+      url: "https://nikhiloffset.vercel.app/"
+    }
+  ]
+};
+
 export {
   illustration,
   greeting,
@@ -744,6 +797,7 @@ export {
   workExperiences,
   openSource,
   bigProjects,
+  otherProjects,
   achievementSection,
   blogSection,
   talkSection,

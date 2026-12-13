@@ -1,28 +1,13 @@
-import React, {useState, useContext, useMemo} from "react";
+import React, {useContext} from "react";
 import "./StartupProjects.scss";
 import ProjectImageSlider from "./ProjectImageSlider";
-import {bigProjects} from "../../portfolio";
+import {bigProjects, otherProjects} from "../../portfolio";
 import {Fade} from "react-reveal";
 import StyleContext from "../../contexts/StyleContext";
 
 export default function StartupProject() {
   const {isDark} = useContext(StyleContext);
-  const [activeCategory, setActiveCategory] = useState("All");
-
-  const projects = useMemo(() => bigProjects.projects || [], []);
-
-  const categories = useMemo(() => {
-    const cats = new Set(["All"]);
-    projects.forEach((p) => {
-      if (p.category) cats.add(p.category);
-    });
-    return Array.from(cats);
-  }, [projects]);
-
-  const filteredProjects = useMemo(() => {
-    if (activeCategory === "All") return projects;
-    return projects.filter((p) => p.category === activeCategory);
-  }, [projects, activeCategory]);
+  const projects = bigProjects.projects || [];
 
   if (!bigProjects.display) {
     return null;
@@ -37,24 +22,8 @@ export default function StartupProject() {
           </div>
         </Fade>
 
-        {/* Category Filter Pills */}
-        {categories.length > 1 && (
-          <div className="project-filter-bar">
-            {categories.map((cat) => (
-              <button
-                key={cat}
-                type="button"
-                className={`filter-pill ${activeCategory === cat ? "active" : ""}`}
-                onClick={() => setActiveCategory(cat)}
-              >
-                {cat}
-              </button>
-            ))}
-          </div>
-        )}
-
         <div className="projects-grid">
-          {filteredProjects.map((project, i) => {
+          {projects.map((project, i) => {
             return (
               <Fade bottom duration={650} delay={i * 60} key={project.projectName}>
                 <div className="modern-project-card">
@@ -112,6 +81,34 @@ export default function StartupProject() {
             );
           })}
         </div>
+
+        {otherProjects.display && otherProjects.projects?.length > 0 && (
+          <div className="other-projects-block">
+            <h3 className="other-projects-heading">{otherProjects.title}</h3>
+            <div className="other-projects-grid">
+              {otherProjects.projects.map((item) => (
+                <div className="other-project-card" key={item.projectName}>
+                  <div className="other-project-top">
+                    <span className="other-project-icon" aria-hidden="true">
+                      {item.icon}
+                    </span>
+                    <h4 className="other-project-title">{item.projectName}</h4>
+                  </div>
+                  <p className="other-project-desc">{item.projectDesc}</p>
+                  <a
+                    href={item.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="other-project-link"
+                  >
+                    <span>Visit Project</span>
+                    <i className="fas fa-external-link-alt"></i>
+                  </a>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );

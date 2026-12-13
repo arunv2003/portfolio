@@ -278,6 +278,118 @@
   }
 }
 
+/* Other Projects (Compact Image-Free Cards) */
+.other-projects-block {
+  margin-top: 32px;
+}
+
+.other-projects-heading {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #f8fafc;
+  margin: 0 0 14px 0;
+}
+
+.other-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.other-project-card {
+  background: rgba(18, 24, 38, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    border-color: rgba(99, 102, 241, 0.4);
+    transform: translateY(-2px);
+  }
+}
+
+.other-project-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.other-project-icon {
+  font-size: 1.1rem;
+}
+
+.other-project-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.other-project-desc {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: #94a3b8;
+  flex: 1;
+}
+
+.other-project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #818cf8;
+  text-decoration: none;
+  margin-top: 4px;
+  width: fit-content;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.projects-section.light-projects {
+  .other-projects-heading,
+  .other-project-title {
+    color: #0f172a;
+  }
+
+  .other-project-card {
+    background: #ffffff;
+    border-color: rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+
+    &:hover {
+      border-color: rgba(79, 70, 229, 0.4);
+    }
+  }
+
+  .other-project-desc {
+    color: #475569;
+  }
+
+  .other-project-link {
+    color: #4f46e5;
+  }
+}
+
+@media (max-width: 960px) {
+  .other-projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .other-projects-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /* Responsive */
 @media (max-width: 1200px) {
   .projects-grid {
