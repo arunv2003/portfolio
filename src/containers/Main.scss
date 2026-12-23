@@ -5,7 +5,7 @@
   color: white;
   width: 100%;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
   position: relative;
   transition: 0.2s ease;
 }
@@ -15,7 +15,7 @@
   color: #0f172a;
   width: 100%;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
   position: relative;
   transition: 0.2s ease;
 

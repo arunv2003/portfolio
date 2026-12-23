@@ -10,6 +10,7 @@ import Contact from "./contact/Contact";
 import Footer from "../components/footer/Footer";
 import ScrollToTopButton from "./topbutton/Top";
 import VoiceAssistant from "../components/voiceAssistant/VoiceAssistant";
+import CursorEffects from "../components/cursorEffects/CursorEffects";
 import SplashScreen from "./splashScreen/SplashScreen";
 import {splashScreen} from "../portfolio";
 import {StyleProvider} from "../contexts/StyleContext";
@@ -68,6 +69,7 @@ const Main = () => {
         <Footer />
         <ScrollToTopButton />
         <VoiceAssistant />
+        <CursorEffects />
       </StyleProvider>
     </div>
   );

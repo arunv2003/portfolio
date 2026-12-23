@@ -1,7 +1,7 @@
 @import "../../_globalColor";
 
 .architecture-section {
-  padding: 28px 0;
+  padding: 0;
   background: #0d121c;
   position: relative;
   border-top: 1px solid rgba(255, 255, 255, 0.05);
@@ -120,7 +120,6 @@
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 16px;
   padding: 24px 24px;
-  backdrop-filter: blur(10px);
   box-shadow: 0 15px 35px -10px rgba(0, 0, 0, 0.5);
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
               border-color 0.3s ease,
@@ -339,5 +338,135 @@
 
   .architecture-marquee-track {
     animation-duration: 25s;
+  }
+}
+
+
+/* Nexto-Style Crossed Diagonal Moving Ribbons */
+.arch-ribbons-stage {
+  position: relative;
+  width: 100%;
+  height: clamp(200px, 18vw, 290px);
+  padding: 0;
+  margin-top: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arch-ribbon {
+  position: absolute;
+  left: -8%;
+  width: 116%;
+  flex-shrink: 0;
+  margin-left: 0;
+  padding: 20px 0;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+}
+
+.arch-ribbon-orange {
+  background: #ef4823;
+  color: #ffffff;
+  transform: rotate(7.2deg);
+  z-index: 1;
+}
+
+.arch-ribbon-black {
+  background: #161616;
+  color: #ffffff;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  transform: rotate(-7.2deg);
+  z-index: 2;
+}
+
+.arch-ribbon-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+
+  &.track-left {
+    animation: ribbonScrollLeft 28s linear infinite;
+  }
+
+  &.track-right {
+    animation: ribbonScrollRight 30s linear infinite;
+  }
+}
+
+.arch-ribbons-stage:hover .arch-ribbon-track {
+  animation-play-state: paused;
+}
+
+.arch-ribbon-group {
+  display: flex;
+  align-items: center;
+}
+
+.arch-ribbon-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding-right: 18px;
+  white-space: nowrap;
+  font-family: "DM Sans", "Inter", sans-serif;
+  font-size: 0.96rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.arch-ribbon-star {
+  font-size: 1rem;
+  opacity: 0.95;
+}
+
+@keyframes ribbonScrollLeft {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes ribbonScrollRight {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@media (max-width: 768px) {
+  .arch-ribbons-stage {
+    height: 180px;
+    padding: 0;
+  }
+
+  .arch-ribbon {
+    padding: 12px 0;
+  }
+
+  .arch-ribbon-orange {
+    transform: rotate(9.5deg);
+  }
+
+  .arch-ribbon-black {
+    transform: rotate(-9.5deg);
+  }
+
+  .arch-ribbon-item {
+    font-size: 0.85rem;
+    gap: 12px;
+    padding-right: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arch-ribbon-track {
+    animation: none !important;
   }
 }

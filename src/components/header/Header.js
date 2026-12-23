@@ -10,15 +10,25 @@ function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
+    let ticking = false;
+    const updateScrolled = () => {
+      ticking = false;
+      const next = window.scrollY > 30;
+      setIsScrolled(prev => (prev !== next ? next : prev));
+    };
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 30);
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateScrolled);
+      }
     };
     const handleKeyDown = (e) => {
       if (e.key === "Escape") {
         setMenuOpen(false);
       }
     };
-    window.addEventListener("scroll", handleScroll);
+    updateScrolled();
+    window.addEventListener("scroll", handleScroll, { passive: true });
     window.addEventListener("keydown", handleKeyDown);
     return () => {
       window.removeEventListener("scroll", handleScroll);

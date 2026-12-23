@@ -22,7 +22,6 @@ pre,
 
 html {
   scroll-behavior: smooth;
-  overflow-x: hidden;
   max-width: 100%;
   width: 100%;
 }
@@ -43,7 +42,6 @@ body {
   color: #e2e8f0;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
   max-width: 100%;
   width: 100%;
   position: relative;
@@ -60,7 +58,7 @@ body.light-mode {
 #root {
   width: 100%;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
   position: relative;
 }
 

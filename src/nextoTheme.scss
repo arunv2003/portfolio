@@ -1,0 +1,249 @@
+/* Nexto (Awaiken) Inspired Background & Card Color Palette
+   Light: #F5F3EF background, #FFFFFF cards, #161616 ink, #666666 body, #EF4823 accent
+   Dark:  #161616 background, #202020 cards, #FFFFFF ink, #B3B3B3 body, #EF4823 accent
+*/
+
+body.light-mode,
+.light-mode {
+  background-color: #f5f3ef !important;
+  color: #161616 !important;
+}
+
+body:not(.light-mode),
+.dark-mode {
+  background-color: #161616 !important;
+  color: #ffffff !important;
+}
+
+/* Header */
+.light-menu.header,
+.light-mode .header {
+  background-color: rgba(245, 243, 239, 0.92) !important;
+  border-bottom-color: rgba(22, 22, 22, 0.1) !important;
+}
+
+.dark-menu.header,
+.dark-mode .header {
+  background-color: rgba(22, 22, 22, 0.92) !important;
+  border-bottom-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.header .code-bracket,
+.header ul.menu li a.active-nav-link,
+.header ul.menu li a:hover {
+  color: #ef4823 !important;
+}
+
+/* Section Backgrounds — Light Mode */
+.greet-main.light-theme,
+.projects-section.light-projects {
+  background: #f5f3ef !important;
+  border-color: rgba(22, 22, 22, 0.1) !important;
+}
+
+.about-section.light-about,
+.skills-command-center.light-skills,
+.experience-section.light-exp {
+  background: #ece9e2 !important;
+  border-color: rgba(22, 22, 22, 0.1) !important;
+}
+
+/* System Architecture & Engineering Flow — Nexto Red-Black Ambient Glow */
+.architecture-section,
+.architecture-section.light-arch,
+.architecture-section.dark-arch {
+  background:
+    radial-gradient(ellipse 55% 42% at 38% 0%, rgba(185, 42, 22, 0.36) 0%, transparent 70%),
+    radial-gradient(ellipse 48% 50% at 94% 72%, rgba(185, 42, 22, 0.3) 0%, transparent 70%),
+    radial-gradient(ellipse 35% 35% at 8% 95%, rgba(255, 255, 255, 0.05) 0%, transparent 65%),
+    #0a0a0a !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+}
+
+.architecture-section .section-title,
+.architecture-section.light-arch .section-title {
+  color: #ffffff !important;
+}
+
+.architecture-section .architecture-node-card,
+.architecture-section.light-arch .architecture-node-card {
+  background: rgba(18, 18, 18, 0.88) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 18px 36px -18px rgba(0, 0, 0, 0.65) !important;
+}
+
+.architecture-section .node-title,
+.architecture-section.light-arch .node-title {
+  color: #ffffff !important;
+}
+
+.architecture-section .node-desc,
+.architecture-section.light-arch .node-desc {
+  color: #a1a1aa !important;
+}
+
+.architecture-section .node-step-number,
+.architecture-section .node-icon-wrapper,
+.architecture-section .flow-arrow-icon {
+  color: #ef4823 !important;
+}
+
+.architecture-section .node-icon-wrapper,
+.architecture-section .node-tech-pill {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.architecture-section .node-tech-pill {
+  color: #e4e4e7 !important;
+}
+
+/* Contact ("Let's Build Something Great") & Footer — Nexto Red-Black Ambient Glow */
+.contact-section,
+.contact-section.light-contact,
+.contact-section.dark-contact {
+  background:
+    radial-gradient(ellipse 55% 42% at 38% 0%, rgba(185, 42, 22, 0.36) 0%, transparent 70%),
+    radial-gradient(ellipse 48% 50% at 94% 72%, rgba(185, 42, 22, 0.3) 0%, transparent 70%),
+    radial-gradient(ellipse 35% 35% at 8% 95%, rgba(255, 255, 255, 0.05) 0%, transparent 65%),
+    #0a0a0a !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+}
+
+.modern-footer,
+.modern-footer.light-footer,
+.modern-footer.dark-footer {
+  background:
+    radial-gradient(ellipse 45% 80% at 92% 40%, rgba(185, 42, 22, 0.22) 0%, transparent 75%),
+    #0a0a0a !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+}
+
+.contact-section .section-title,
+.contact-section.light-contact .section-title {
+  color: #ffffff !important;
+}
+
+.contact-section .contact-info-panel,
+.contact-section .contact-form-card,
+.contact-section.light-contact .contact-info-panel,
+.contact-section.light-contact .contact-form-card {
+  background: rgba(18, 18, 18, 0.88) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 18px 36px -18px rgba(0, 0, 0, 0.65) !important;
+}
+
+.contact-section .panel-title,
+.contact-section .form-title,
+.contact-section .channel-value,
+.contact-section .form-label {
+  color: #ffffff !important;
+}
+
+.contact-section .panel-desc,
+.contact-section .channel-label,
+.modern-footer .copyright-text {
+  color: #a1a1aa !important;
+}
+
+.contact-section .channel-item,
+.contact-section .social-btn,
+.contact-section .form-input,
+.modern-footer .footer-social-btn {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  color: #f4f4f5 !important;
+}
+
+.contact-section .channel-icon {
+  background: rgba(239, 72, 35, 0.15) !important;
+  color: #ef4823 !important;
+}
+
+.contact-section .form-input::placeholder {
+  color: #71717a !important;
+}
+
+/* Section Backgrounds — Dark Mode */
+.greet-main.dark-theme,
+.projects-section.dark-projects,
+.contact-section.dark-contact {
+  background: #161616 !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.about-section.dark-about,
+.skills-command-center.dark-skills,
+.architecture-section.dark-arch,
+.experience-section.dark-exp,
+.modern-footer.dark-footer {
+  background: #1c1c1c !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Cards & Elevated Surfaces — Light Mode */
+.light-theme .hero-portrait-frame,
+.light-about .about-narrative-card,
+.light-about .stat-card,
+.light-skills .skills-studio-console,
+.light-skills .marquee-pill,
+.light-skills .fluid-tech-badge,
+.light-projects .modern-project-card,
+.light-projects .other-project-card,
+.light-exp .timeline-card,
+.light-exp .education-card-modern {
+  background: #ffffff !important;
+  border-color: rgba(22, 22, 22, 0.1) !important;
+  box-shadow: 0 10px 28px -14px rgba(22, 22, 22, 0.08) !important;
+}
+
+/* Cards & Elevated Surfaces — Dark Mode */
+.dark-theme .hero-portrait-frame,
+.dark-about .about-narrative-card,
+.dark-about .stat-card,
+.dark-skills .skills-studio-console,
+.dark-skills .marquee-pill,
+.dark-skills .fluid-tech-badge,
+.dark-arch .architecture-node-card,
+.dark-projects .modern-project-card,
+.dark-projects .other-project-card,
+.dark-exp .timeline-card,
+.dark-exp .education-card-modern,
+.dark-contact .contact-info-panel,
+.dark-contact .contact-form-card,
+.dark-contact .channel-item {
+  background: #222222 !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 14px 32px -16px rgba(0, 0, 0, 0.45) !important;
+}
+
+/* Accent Color (#EF4823) for Primary Actions & Key Indicators */
+.btn-hero-primary,
+.submit-btn,
+#topButton,
+.voice-fab,
+.voice-btn-primary {
+  background: #ef4823 !important;
+  border-color: #ef4823 !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 18px rgba(239, 72, 35, 0.25) !important;
+
+  &:hover:not(:disabled) {
+    background: #d63b18 !important;
+    border-color: #d63b18 !important;
+    box-shadow: 0 10px 24px rgba(239, 72, 35, 0.35) !important;
+  }
+}
+
+.hero-eyebrow,
+.about-identity-role,
+.visit-project-link,
+.other-project-link,
+.light-exp .role-title,
+.dark-exp .role-title {
+  color: #ef4823 !important;
+}
