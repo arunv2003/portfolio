@@ -3,13 +3,33 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.arunverma.online/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://www.arunverma.online/arun-kumar-verma.webp</image:loc>
       <image:title>Arun Kumar Verma - Full Stack &amp; MERN Stack Developer</image:title>
       <image:caption>Profile photo of Arun Kumar Verma, Full Stack Developer in India</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.arunverma.online/images/gallery/arun-kumar-verma-college-portrait.jpg</image:loc>
+      <image:title>Arun Kumar Verma - College Farewell Portrait</image:title>
+      <image:caption>Arun Kumar Verma (Arun Verma) - Full Stack Developer</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.arunverma.online/images/gallery/arun-kumar-verma-friends-campus.jpg</image:loc>
+      <image:title>Arun Kumar Verma with College Friends</image:title>
+      <image:caption>Arun Kumar Verma at college campus</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.arunverma.online/images/gallery/arun-kumar-verma-traditional-portrait.jpg</image:loc>
+      <image:title>Arun Kumar Verma - Traditional Attire Portrait</image:title>
+      <image:caption>Arun Kumar Verma (Arun Verma) portrait in traditional Indian attire</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.arunverma.online/images/gallery/arun-kumar-verma-ethnic-smile.jpg</image:loc>
+      <image:title>Arun Kumar Verma - Full Stack Developer India</image:title>
+      <image:caption>Arun Kumar Verma portrait</image:caption>
     </image:image>
   </url>
 </urlset>

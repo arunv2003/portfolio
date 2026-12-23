@@ -42,8 +42,7 @@
 }
 
 @media (hover: none), (pointer: coarse) {
-  .cursor-follow-dot,
-  .cursor-burst-layer {
+  .cursor-follow-dot {
     display: none;
   }
 }

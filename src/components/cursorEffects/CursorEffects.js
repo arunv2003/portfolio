@@ -24,11 +24,11 @@ export default function CursorEffects() {
     const finePointer =
       window.matchMedia && window.matchMedia("(pointer: fine)").matches;
 
-    if (reducedMotion || !finePointer) return;
+    if (reducedMotion) return;
 
     const dot = dotRef.current;
     const layer = burstLayerRef.current;
-    if (!dot || !layer) return;
+    if (!layer) return;
 
     let targetX = -100;
     let targetY = -100;
@@ -38,13 +38,16 @@ export default function CursorEffects() {
     let isVisible = false;
 
     const renderLoop = () => {
-      currentX += (targetX - currentX) * 0.25;
-      currentY += (targetY - currentY) * 0.25;
-      dot.style.transform = `translate3d(${currentX}px, ${currentY}px, 0) translate(-50%, -50%)`;
+      if (dot) {
+        currentX += (targetX - currentX) * 0.25;
+        currentY += (targetY - currentY) * 0.25;
+        dot.style.transform = `translate3d(${currentX}px, ${currentY}px, 0) translate(-50%, -50%)`;
+      }
       rafId = window.requestAnimationFrame(renderLoop);
     };
 
     const handleMouseMove = e => {
+      if (!dot) return;
       targetX = e.clientX;
       targetY = e.clientY;
       if (!isVisible) {
@@ -56,11 +59,12 @@ export default function CursorEffects() {
     };
 
     const handleMouseLeave = () => {
+      if (!dot) return;
       dot.style.opacity = "0";
       isVisible = false;
     };
 
-    const handleClick = e => {
+    const spawnBurst = (clientX, clientY) => {
       const particleCount = 14;
       for (let i = 0; i < particleCount; i++) {
         const particle = document.createElement("span");
@@ -73,8 +77,8 @@ export default function CursorEffects() {
         const size = 9 + Math.random() * 7;
         const color = BURST_COLORS[Math.floor(Math.random() * BURST_COLORS.length)];
 
-        particle.style.left = `${e.clientX}px`;
-        particle.style.top = `${e.clientY}px`;
+        particle.style.left = `${clientX}px`;
+        particle.style.top = `${clientY}px`;
         particle.style.width = `${size}px`;
         particle.style.height = `${size}px`;
         particle.style.backgroundColor = color;
@@ -90,16 +94,22 @@ export default function CursorEffects() {
       }
     };
 
-    rafId = window.requestAnimationFrame(renderLoop);
-    window.addEventListener("mousemove", handleMouseMove, { passive: true });
-    document.addEventListener("mouseleave", handleMouseLeave);
-    window.addEventListener("click", handleClick, { passive: true });
+    const handlePointerDown = e => {
+      spawnBurst(e.clientX, e.clientY);
+    };
+
+    if (finePointer && dot) {
+      rafId = window.requestAnimationFrame(renderLoop);
+      window.addEventListener("mousemove", handleMouseMove, { passive: true });
+      document.addEventListener("mouseleave", handleMouseLeave);
+    }
+    window.addEventListener("pointerdown", handlePointerDown, { passive: true });
 
     return () => {
       if (rafId) window.cancelAnimationFrame(rafId);
       window.removeEventListener("mousemove", handleMouseMove);
       document.removeEventListener("mouseleave", handleMouseLeave);
-      window.removeEventListener("click", handleClick);
+      window.removeEventListener("pointerdown", handlePointerDown);
     };
   }, []);
 
