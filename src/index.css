@@ -6,13 +6,17 @@
     url("./assets/fonts/Agustina.woff") format("woff");
   font-display: swap;
 }
+
 @font-face {
   font-family: "Montserrat";
   src: local("Montserrat"),
     url("./assets/fonts/Montserrat-Regular.ttf") format("woff");
   font-display: swap;
 }
-code, pre, .font-mono {
+
+code,
+pre,
+.font-mono {
   font-family: 'JetBrains Mono', 'Fira Code', source-code-pro, Menlo, Monaco, Consolas, monospace;
 }
 
@@ -132,4 +136,3 @@ body.light-mode ::-webkit-scrollbar-thumb:hover {
     font-size: 14.5px;
   }
 }
-

@@ -10,8 +10,8 @@
   position: relative;
   overflow: visible;
   background: radial-gradient(circle at 80% 20%, rgba(99, 102, 241, 0.12) 0%, rgba(11, 15, 23, 0) 50%),
-              radial-gradient(circle at 10% 80%, rgba(14, 165, 233, 0.08) 0%, rgba(11, 15, 23, 0) 40%),
-              #0b0f17;
+    radial-gradient(circle at 10% 80%, rgba(14, 165, 233, 0.08) 0%, rgba(11, 15, 23, 0) 40%),
+    #0b0f17;
 }
 
 .greeting-container {
@@ -62,10 +62,13 @@
 }
 
 @keyframes pulse-ring {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: scale(1);
     opacity: 1;
   }
+
   50% {
     transform: scale(1.4);
     opacity: 0.5;
@@ -94,9 +97,11 @@
   0% {
     background-position: 0% 50%;
   }
+
   50% {
     background-position: 100% 50%;
   }
+
   100% {
     background-position: 0% 50%;
   }
@@ -111,7 +116,8 @@
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  min-height: 1.85em; /* Prevents layout shifting during typing */
+  min-height: 1.85em;
+  /* Prevents layout shifting during typing */
 }
 
 .role-prefix {
@@ -126,6 +132,7 @@
     transform: translateX(0);
     opacity: 0.8;
   }
+
   100% {
     transform: translateX(2px);
     opacity: 1;
@@ -146,9 +153,12 @@
 }
 
 @keyframes blink-cursor {
-  0%, 100% {
+
+  0%,
+  100% {
     opacity: 1;
   }
+
   50% {
     opacity: 0;
   }
@@ -243,10 +253,12 @@
     background: rgba(56, 189, 248, 0.14);
     color: #38bdf8;
   }
+
   &.stat-icon-purple {
     background: rgba(168, 85, 247, 0.16);
     color: #c084fc;
   }
+
   &.stat-icon-gold {
     background: rgba(250, 204, 21, 0.16);
     color: #facc15;
@@ -378,6 +390,7 @@
 
 .hero-social-link[title="LinkedIn"] {
   color: #0a66c2;
+
   &:hover {
     background: rgba(10, 102, 194, 0.12);
     border-color: rgba(10, 102, 194, 0.4);
@@ -386,6 +399,7 @@
 
 .hero-social-link[title="GitHub"] {
   color: #f0f6fc;
+
   &:hover {
     background: rgba(240, 246, 252, 0.12);
     border-color: rgba(240, 246, 252, 0.4);
@@ -394,6 +408,7 @@
 
 .hero-social-link[title="Facebook"] {
   color: #1877f2;
+
   &:hover {
     background: rgba(24, 119, 242, 0.12);
     border-color: rgba(24, 119, 242, 0.4);
@@ -407,6 +422,7 @@
     background-clip: text;
     -webkit-text-fill-color: transparent;
   }
+
   &:hover {
     background: rgba(228, 64, 95, 0.12);
     border-color: rgba(228, 64, 95, 0.4);
@@ -415,6 +431,7 @@
 
 .hero-social-link[title="YouTube"] {
   color: #ff0000;
+
   &:hover {
     background: rgba(255, 0, 0, 0.12);
     border-color: rgba(255, 0, 0, 0.4);
@@ -423,6 +440,7 @@
 
 .hero-social-link[title="Email"] {
   color: #ea4335;
+
   &:hover {
     background: rgba(234, 67, 53, 0.12);
     border-color: rgba(234, 67, 53, 0.4);
@@ -544,7 +562,7 @@
   border-radius: 14px;
   overflow: hidden;
   box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7),
-              0 0 30px rgba(99, 102, 241, 0.15);
+    0 0 30px rgba(99, 102, 241, 0.15);
   backdrop-filter: blur(16px);
   transition: all 0.3s ease;
   width: 100%;
@@ -556,7 +574,7 @@
 .terminal-window:hover {
   border-color: rgba(99, 102, 241, 0.3);
   box-shadow: 0 30px 70px -15px rgba(0, 0, 0, 0.8),
-              0 0 40px rgba(99, 102, 241, 0.22);
+    0 0 40px rgba(99, 102, 241, 0.22);
 }
 
 .terminal-header {
@@ -586,9 +604,17 @@
   border-radius: 50%;
 }
 
-.dot-red { background: #ef4444; }
-.dot-yellow { background: #f59e0b; }
-.dot-green { background: #10b981; }
+.dot-red {
+  background: #ef4444;
+}
+
+.dot-yellow {
+  background: #f59e0b;
+}
+
+.dot-green {
+  background: #10b981;
+}
 
 .terminal-tabs {
   display: flex;
@@ -666,11 +692,27 @@
   min-width: max-content;
 }
 
-.token-keyword { color: #c084fc; font-weight: 500; }
-.token-string { color: #34d399; }
-.token-function { color: #38bdf8; }
-.token-comment { color: #64748b; font-style: italic; }
-.token-boolean { color: #fb923c; }
+.token-keyword {
+  color: #c084fc;
+  font-weight: 500;
+}
+
+.token-string {
+  color: #34d399;
+}
+
+.token-function {
+  color: #38bdf8;
+}
+
+.token-comment {
+  color: #64748b;
+  font-style: italic;
+}
+
+.token-boolean {
+  color: #fb923c;
+}
 
 .terminal-footer {
   background: #090d15;
@@ -706,6 +748,7 @@
   gap: 14px;
   flex-wrap: wrap;
 }
+
 /* Floating Badges */
 .floating-badge {
   position: absolute;
@@ -751,9 +794,12 @@
 }
 
 @keyframes float-pill {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(-7px);
   }
@@ -781,7 +827,7 @@
   &:hover {
     border-color: rgba(99, 102, 241, 0.3);
     box-shadow: 0 15px 50px -10px rgba(0, 0, 0, 0.6),
-                0 0 20px rgba(99, 102, 241, 0.1);
+      0 0 20px rgba(99, 102, 241, 0.1);
   }
 }
 
@@ -802,11 +848,25 @@
 }
 
 @keyframes ring-rotate {
-  0% { background: linear-gradient(0deg, #6366f1, #38bdf8, #818cf8); }
-  25% { background: linear-gradient(90deg, #6366f1, #38bdf8, #818cf8); }
-  50% { background: linear-gradient(180deg, #6366f1, #38bdf8, #818cf8); }
-  75% { background: linear-gradient(270deg, #6366f1, #38bdf8, #818cf8); }
-  100% { background: linear-gradient(360deg, #6366f1, #38bdf8, #818cf8); }
+  0% {
+    background: linear-gradient(0deg, #6366f1, #38bdf8, #818cf8);
+  }
+
+  25% {
+    background: linear-gradient(90deg, #6366f1, #38bdf8, #818cf8);
+  }
+
+  50% {
+    background: linear-gradient(180deg, #6366f1, #38bdf8, #818cf8);
+  }
+
+  75% {
+    background: linear-gradient(270deg, #6366f1, #38bdf8, #818cf8);
+  }
+
+  100% {
+    background: linear-gradient(360deg, #6366f1, #38bdf8, #818cf8);
+  }
 }
 
 .profile-avatar-inner {
@@ -906,8 +966,8 @@
 /* Light theme overrides */
 .greet-main.light-theme {
   background: radial-gradient(circle at 80% 20%, rgba(99, 102, 241, 0.08) 0%, rgba(248, 250, 252, 0) 50%),
-              radial-gradient(circle at 10% 80%, rgba(14, 165, 233, 0.06) 0%, rgba(248, 250, 252, 0) 40%),
-              #f8fafc;
+    radial-gradient(circle at 10% 80%, rgba(14, 165, 233, 0.06) 0%, rgba(248, 250, 252, 0) 40%),
+    #f8fafc;
 
   .greeting-badge {
     background: rgba(99, 102, 241, 0.08);
@@ -989,12 +1049,14 @@
 
     &[title="GitHub"] {
       color: #181717;
+
       &:hover {
         background: rgba(24, 23, 23, 0.08);
         border-color: rgba(24, 23, 23, 0.35);
       }
     }
   }
+
   .floating-badge {
     background: #ffffff;
     color: #0f172a;
@@ -1046,7 +1108,7 @@
     &:hover {
       border-color: rgba(99, 102, 241, 0.3);
       box-shadow: 0 15px 50px -10px rgba(0, 0, 0, 0.12),
-                  0 0 20px rgba(99, 102, 241, 0.08);
+        0 0 20px rgba(99, 102, 241, 0.08);
     }
   }
 
@@ -1262,4 +1324,3 @@
     padding: 8px 10px;
   }
 }
-

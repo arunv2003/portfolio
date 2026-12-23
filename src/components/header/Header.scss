@@ -68,10 +68,13 @@
 }
 
 @keyframes pulse-dot {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: scale(1);
     opacity: 1;
   }
+
   50% {
     transform: scale(1.3);
     opacity: 0.6;
@@ -233,16 +236,20 @@
   .logo {
     color: #0f172a;
   }
+
   .logo-name {
     color: #0f172a;
   }
+
   ul.menu li a {
     color: #475569;
   }
+
   ul.menu li a:hover {
     color: #0f172a;
     background-color: rgba(0, 0, 0, 0.05);
   }
+
   .nav-resume-btn {
     background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%) !important;
     color: #ffffff !important;
@@ -277,6 +284,7 @@
       color: #0f172a !important;
     }
   }
+
   .menu-icon .navicon,
   .menu-icon .navicon:before,
   .menu-icon .navicon:after {
@@ -372,16 +380,16 @@
     top: -7px;
   }
 
-  .header .menu-btn:checked ~ .menu-icon .navicon {
+  .header .menu-btn:checked~.menu-icon .navicon {
     background: transparent !important;
   }
 
-  .header .menu-btn:checked ~ .menu-icon .navicon:before {
+  .header .menu-btn:checked~.menu-icon .navicon:before {
     transform: rotate(-45deg);
     top: 0;
   }
 
-  .header .menu-btn:checked ~ .menu-icon .navicon:after {
+  .header .menu-btn:checked~.menu-icon .navicon:after {
     transform: rotate(45deg);
     top: 0;
   }
@@ -402,14 +410,14 @@
     pointer-events: none;
     overflow: hidden;
     transition: max-height 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-                padding 0.3s ease,
-                opacity 0.25s ease,
-                visibility 0.3s ease;
+      padding 0.3s ease,
+      opacity 0.25s ease,
+      visibility 0.3s ease;
     box-shadow: 0 25px 50px rgba(0, 0, 0, 0.85);
     z-index: 1001;
   }
 
-  .header .menu-btn:checked ~ ul.menu {
+  .header .menu-btn:checked~ul.menu {
     max-height: 80vh;
     overflow-y: auto;
     padding: 16px 18px 24px 18px;
@@ -471,6 +479,7 @@
 
   /* Light theme on mobile */
   .header:not(.dark-menu) {
+
     .menu-icon .navicon,
     .menu-icon .navicon:before,
     .menu-icon .navicon:after {
@@ -485,6 +494,7 @@
       li a {
         color: #1e293b;
       }
+
       li a:hover {
         background-color: rgba(0, 0, 0, 0.05);
       }
@@ -501,4 +511,3 @@
     padding: 10px 14px;
   }
 }
-

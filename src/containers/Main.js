@@ -6,7 +6,6 @@ import Skills from "./skills/Skills";
 import Architecture from "./architecture/Architecture";
 import StartupProject from "./StartupProjects/StartupProject";
 import WorkExperience from "./workExperience/WorkExperience";
-import Faq from "../components/faq/Faq";
 import Contact from "./contact/Contact";
 import Footer from "../components/footer/Footer";
 import ScrollToTopButton from "./topbutton/Top";
@@ -64,7 +63,6 @@ const Main = () => {
           <Architecture />
           <StartupProject />
           <WorkExperience />
-          <Faq />
           <Contact />
         </main>
         <Footer />

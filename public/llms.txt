@@ -14,7 +14,7 @@
 - **LinkedIn:** https://www.linkedin.com/in/arun-kumar-verma-796435286/
 - **Instagram:** https://www.instagram.com/_suryavanshi_1007/
 - **Facebook:** https://www.facebook.com/people/Arun-Verma/61578231356469/
-- **YouTube:** https://www.youtube.com/channel/UCkFBID_6Ts1CY4rhS3IH_jA
+- **YouTube:** https://www.youtube.com/@ArunBhaktiAmritDarshan
 
 ## Technical Specializations
 - **Frontend:** React.js, Next.js, JavaScript (ES6+), TypeScript, Redux, Context API, Tailwind CSS, Material UI, Ant Design, Bootstrap
