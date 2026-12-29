@@ -563,7 +563,7 @@ const workExperiences = {
       role: "Full Stack Developer",
       company: "Namami Infotech India Pvt. Ltd.",
       location: "Okhla Phase 1, New Delhi, India",
-      date: "July 2025 – Present",
+      date: "July 2026 – Present",
       desc: "Architecting and developing full-stack web applications, business platforms, and backend services supporting business discovery and customer engagement.",
       descBullets: [
         "Contributed to core production projects including 'Nut-flix.in' and 'Society Management System' using MERN stack and Next.js.",
@@ -575,7 +575,7 @@ const workExperiences = {
       role: "Full Stack Developer",
       company: "Gahmar Admark Solutions Pvt. Ltd. (GASPL)",
       location: "Chinhat, Lucknow, Uttar Pradesh",
-      date: "April 2024 – June 2025",
+      date: "April 2025 – June 2026",
       desc: "Architecting and developing full-stack web applications, business platforms, and backend services supporting business discovery and customer engagement.",
       descBullets: [
         "Contributed to core production projects including 'Happening Bazar Ads', 'web.gamsgroup.in', and 'Vendor Listings Website' using MERN stack and Next.js.",
@@ -587,7 +587,7 @@ const workExperiences = {
       role: "Mern Stack Developer",
       company: "Hanumant Technology Pvt Ltd",
       location: "Aliganj, Lucknow, Uttar Pradesh",
-      date: "Nov 2024 – May 2025",
+      date: "Oct 2024 – March 2025",
       desc: "Completed a 6-month intensive internship focusing on e-commerce catalog operations, digital content distribution, and customer outreach.",
       descBullets: [
         "Supported live product listings, pricing updates, inventory accuracy, and content synchronization across the e-commerce platform.",
