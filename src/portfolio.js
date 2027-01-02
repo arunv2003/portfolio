@@ -319,46 +319,40 @@ const bigProjects = {
       ]
     },
     {
-      projectName: "Satya Collection",
-      icon: "💼",
-      category: "Management System",
+      projectName: "Evara Life Sciences",
+      icon: "💊",
+      category: "Healthcare & Pharma",
       isLive: true,
       projectDesc:
-        "Digital workforce & field-collection portal with employee self-onboarding, attendance matrix, customer loan directory, and real-time task tracking.",
+        "Pharmaceutical distribution and medicine SKU catalog platform with product search, monthly reporting, and support portal.",
       images: [
         {
-          url: "/images/projects/satya-collection/satya_portal.jpg",
-          caption: "Satya Collection Self-Onboarding & Login Portal"
+          url: "/images/projects/evara-life-sciences/evara_home.jpg",
+          caption: "Evara Life Sciences Storefront & Top Offers"
         },
         {
-          url: "/images/projects/satya-collection/satya_login.jpg",
-          caption: "Workforce Management Authentication"
+          url: "/images/projects/evara-life-sciences/evara_products.jpg",
+          caption: "Top Selling Medicine Catalog & Cart"
         },
         {
-          url: "/images/projects/satya-collection/satya_attendance.png",
-          caption: "Monthly Attendance Matrix"
+          url: "/images/projects/evara-life-sciences/evara_values.jpg",
+          caption: "Our Core Values"
         },
         {
-          url: "/images/projects/satya-collection/satya_customers.jpg",
-          caption: "Customers Directory & Loan Profiles"
-        },
-        {
-          url: "/images/projects/satya-collection/satya_tasks.jpg",
-          caption: "Team Tasks & Collection Tracking"
+          url: "/images/projects/evara-life-sciences/evara_about.jpg",
+          caption: "Leading Pharmaceutical Distribution"
         }
       ],
       techStack: [
         "React.js",
-        "Node.js",
-        "Express.js",
-        "MongoDB",
-        "Tailwind CSS",
-        "Google Maps API"
+        "Material UI",
+        "PHP",
+        "REST APIs"
       ],
       footerLink: [
         {
           name: "VISIT PROJECT",
-          url: "https://styacolletion-frontend.vercel.app/",
+          url: "https://www.evaralifesciences.com/",
           icon: "fas fa-external-link-alt"
         }
       ]
@@ -780,6 +774,27 @@ const otherProjects = {
       projectDesc:
         "Employee management system for staff records, operations, and daily tracking.",
       url: "https://nikhiloffset.vercel.app/"
+    },
+    {
+      projectName: "Satya Collection",
+      icon: "💼",
+      projectDesc:
+        "Digital workforce & field-collection portal with onboarding, attendance matrix, and task tracking.",
+      url: "https://styacolletion-frontend.vercel.app/"
+    },
+    {
+      projectName: "Vinbiotech",
+      icon: "🏥",
+      projectDesc:
+        "Medical, healthcare, hygiene, and disposable products supplier platform for hospitals, clinics, and distributors.",
+      url: "https://vinbiotech.vercel.app/"
+    },
+    {
+      projectName: "Vin Biotech",
+      icon: "🔬",
+      projectDesc:
+        "vinbiotech supplies reliable medical, hygiene, and disposable products to hospitals, clinics, distributors, and businesses.",
+      url: "https://vinbiotech.vercel.app/"
     }
   ]
 };

@@ -29,6 +29,7 @@
 
 ## Verified Live Projects
 - **Arun Enterprises HRMS:** Enterprise HRMS with executive dashboard, employee directory, attendance & leave calendar, payroll & payslips, dynamic RBAC, and analytics — https://arunenterprises.arunverma.online/
+- **Evara Life Sciences:** Pharmaceutical distribution and medicine SKU catalog platform — https://www.evaralifesciences.com/
 - **AS IT Solutions LMS (SaaS):** Multi-tenant SaaS Learning Management System for schools & colleges — https://lmssaassoftwarefrontend.vercel.app/
 - **Satya Collection:** Workforce & field-collection portal with onboarding, attendance matrix, and task tracking — https://styacolletion-frontend.vercel.app/
 - **LIT Connect:** College ERP & institute management system — https://lit-connect.vercel.app
@@ -39,4 +40,6 @@
 - **Chauhan Medical Store:** Business web platform for Chauhan Pharma & Chauhan Tenthouse — https://chauhan-medical-store.vercel.app/
 - **Vedanta Tech:** Distributed network infrastructure & technology web platform — https://vedanta-tech.arunverma.online/
 - **Nikhil Offset:** Employee management system — https://nikhiloffset.vercel.app/
+- **Vinbiotech:** Medical & healthcare products supplier platform — https://vinbiotech.vercel.app/
 - **VinWorld Docket Management:** Logistics docket management with OCR photo scan — https://vinworld-ocr.vercel.app/login
+
